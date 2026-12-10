@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מעקב רכש</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="מעקב רכש">
+<meta name="theme-color" content="#F59E0B">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<style>html,body{height:100%;margin:0;background:#1C1917;display:grid;place-items:center;font-family:system-ui,sans-serif;color:#fff}img{width:96px;border-radius:22px}p{opacity:.7;text-align:center}</style>
+</head>
+<body>
+<div style="text-align:center;padding:24px"><img src="apple-touch-icon.png" alt=""><h2>מעקב רכש</h2><p id="msg">כדי לשמור עם הלוגו: כפתור השיתוף ← "הוספה למסך הבית"</p><a id="go" style="display:inline-block;margin-top:12px;padding:14px 28px;border-radius:14px;background:linear-gradient(135deg,#FBBF24,#EA580C);color:#fff;text-decoration:none;font-weight:700">פתיחת האפליקציה</a></div>
+<script>
+var APP='https://script.google.com/macros/s/AKfycbzhajo4bwDw33Ntryb8VUObvYWkOBJBTx4iqYPLF7xY6tEEt1R14cEkbbh1fipDZ2bDJQ/exec';
+document.getElementById('go').href=APP;
+if(window.navigator.standalone||matchMedia('(display-mode: standalone)').matches){document.getElementById('msg').textContent='פותח…';location.replace(APP)}
+</script>
+</body>
+</html>
